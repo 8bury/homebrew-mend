@@ -13,7 +13,7 @@ cask "mend" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Mend.app"
   binary "#{appdir}/Mend.app/Contents/MacOS/mend"
