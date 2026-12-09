@@ -20,9 +20,10 @@ cask "mend" do
 
   # mend is ad-hoc signed and not notarized. without this, macOS may run it from a
   # translocated copy and the Accessibility permission never registers.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Mend.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/Mend.app"],
+        must_succeed: false
   end
 
   zap trash: "~/Library/Application Support/mend"
