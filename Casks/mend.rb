@@ -1,6 +1,6 @@
 cask "mend" do
-  version "0.2.0"
-  sha256 "4194f128d06296be79db0fecd2e3ab7bfc47d0c22705671efdeed074f39fc975"
+  version "0.2.1"
+  sha256 "ef17061c885abcc3afcef6b721a9d8f1ccc839cabb40a1e5787a559fa3104959"
 
   url "https://github.com/8bury/mend/releases/download/v#{version}/mend-#{version}-macos-arm64.dmg"
   name "Mend"
